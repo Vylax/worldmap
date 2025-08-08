@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .world-map {
+    @apply relative w-full h-full bg-gradient-to-br from-blue-900 to-indigo-900;
+  }
+  
+  .node {
+    @apply cursor-pointer transition-all duration-200 ease-in-out;
+  }
+  
+  .node:hover {
+    @apply scale-110 drop-shadow-lg;
+  }
+  
+  .network-connections {
+    @apply transition-all duration-300 ease-in-out;
+  }
+  
+  .network-connections line {
+    @apply transition-all duration-300 ease-in-out;
+  }
+  
+  .network-connections line:hover {
+    @apply opacity-80;
+    stroke-width: 2px;
+  }
+  
+  .tooltip {
+    @apply absolute bg-gray-800 text-white px-3 py-2 rounded-lg shadow-lg border border-gray-600;
+    @apply text-sm font-medium z-50 pointer-events-none;
+    @apply opacity-0 transition-opacity duration-200 ease-in-out;
+  }
+  
+  .tooltip.visible {
+    @apply opacity-100;
+  }
+
+  /* Custom slider styling */
+  .slider::-webkit-slider-thumb {
+    @apply appearance-none w-4 h-4 bg-blue-500 rounded-full cursor-pointer;
+    @apply border-2 border-white shadow-lg transition-all duration-200;
+  }
+  
+  .slider::-webkit-slider-thumb:hover {
+    @apply bg-blue-400 scale-110;
+  }
+  
+  .slider::-moz-range-thumb {
+    @apply w-4 h-4 bg-blue-500 rounded-full cursor-pointer;
+    @apply border-2 border-white shadow-lg transition-all duration-200;
+    border: none;
+  }
+  
+  .slider::-moz-range-thumb:hover {
+    @apply bg-blue-400 scale-110;
+  }
+  
+  .slider::-webkit-slider-track {
+    @apply bg-gray-700 rounded-lg;
+  }
+  
+  .slider::-moz-range-track {
+    @apply bg-gray-700 rounded-lg;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+} 

@@ -1,0 +1,872 @@
+[
+    {
+      "id": "na_arctic_west",
+      "name": "Beaufort Sea",
+      "latitude": 70.0,
+      "longitude": -135.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Arctic Alaska/Canada"
+    },
+    {
+      "id": "na_alaska",
+      "name": "Alaska",
+      "latitude": 61.0,
+      "longitude": -150.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Alaskan coast"
+    },
+    {
+      "id": "na_aleutian",
+      "name": "Aleutian Islands",
+      "latitude": 52.0,
+      "longitude": -170.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Aleutian chain"
+    },
+    {
+      "id": "na_pacific_nw",
+      "name": "Pacific Northwest",
+      "latitude": 48.0,
+      "longitude": -122.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "city_cluster",
+      "description": "Pacific Northwest"
+    },
+    {
+      "id": "na_west_coast",
+      "name": "North America West Coast",
+      "latitude": 36.0,
+      "longitude": -120.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "California coast"
+    },
+    {
+      "id": "na_baja",
+      "name": "Baja California",
+      "latitude": 28.0,
+      "longitude": -113.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Baja Peninsula"
+    },
+    {
+      "id": "na_mexico_west",
+      "name": "West Mexico",
+      "latitude": 20.0,
+      "longitude": -105.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Jalisco coast"
+    },
+    {
+      "id": "na_central_america",
+      "name": "Central America",
+      "latitude": 13.0,
+      "longitude": -88.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "El Salvador/Honduras"
+    },
+    {
+      "id": "na_panama",
+      "name": "Panama",
+      "latitude": 8.5,
+      "longitude": -80.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Isthmus of Panama"
+    },
+    {
+      "id": "na_yucatan",
+      "name": "Yucatan Peninsula",
+      "latitude": 21.0,
+      "longitude": -88.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Yucatan coast"
+    },
+    {
+      "id": "na_mexico_gulf",
+      "name": "Gulf of Mexico",
+      "latitude": 22.0,
+      "longitude": -95.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Gulf coast of Mexico"
+    },
+    {
+      "id": "na_gulf_us",
+      "name": "US Gulf Coast",
+      "latitude": 29.5,
+      "longitude": -91.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Louisiana/Texas coast"
+    },
+    {
+      "id": "na_florida",
+      "name": "Florida",
+      "latitude": 28.0,
+      "longitude": -82.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Florida Peninsula"
+    },
+    {
+      "id": "na_carolinas",
+      "name": "The Carolinas",
+      "latitude": 34.0,
+      "longitude": -78.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "US Southeast coast"
+    },
+    {
+      "id": "na_east_coast",
+      "name": "North America East Coast",
+      "latitude": 40.0,
+      "longitude": -74.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "city_cluster",
+      "description": "US East Coast"
+    },
+    {
+      "id": "na_canada_east",
+      "name": "Eastern Canada",
+      "latitude": 47.0,
+      "longitude": -60.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Canadian Maritimes"
+    },
+    {
+      "id": "na_labrador",
+      "name": "Labrador Sea",
+      "latitude": 55.0,
+      "longitude": -58.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Labrador coast"
+    },
+    {
+      "id": "na_hudson_bay",
+      "name": "Hudson Bay",
+      "latitude": 58.0,
+      "longitude": -85.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Southern Hudson Bay"
+    },
+    {
+      "id": "na_baffin",
+      "name": "Baffin Island",
+      "latitude": 68.0,
+      "longitude": -72.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Baffin Island coast"
+    },
+    {
+      "id": "na_greenland",
+      "name": "Greenland",
+      "latitude": 70.0,
+      "longitude": -45.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Southern Greenland"
+    },
+    {
+      "id": "caribbean_cuba",
+      "name": "Cuba",
+      "latitude": 22.0,
+      "longitude": -79.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Cuba"
+    },
+    {
+      "id": "caribbean_hispaniola",
+      "name": "Hispaniola",
+      "latitude": 19.0,
+      "longitude": -71.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Hispaniola"
+    },
+    {
+      "id": "sa_colombia",
+      "name": "Colombia",
+      "latitude": 4.0,
+      "longitude": -77.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Colombian Pacific coast"
+    },
+    {
+      "id": "sa_west",
+      "name": "South America West Coast",
+      "latitude": -12.0,
+      "longitude": -77.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Peruvian coast"
+    },
+    {
+      "id": "sa_chile_north",
+      "name": "Northern Chile",
+      "latitude": -22.0,
+      "longitude": -70.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Atacama coast"
+    },
+    {
+      "id": "sa_north",
+      "name": "Northern South America",
+      "latitude": 8.0,
+      "longitude": -65.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Venezuela"
+    },
+    {
+      "id": "sa_guianas",
+      "name": "The Guianas",
+      "latitude": 5.0,
+      "longitude": -55.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Guyana/Suriname coast"
+    },
+    {
+      "id": "sa_brazil_north",
+      "name": "Northeast Brazil",
+      "latitude": -5.0,
+      "longitude": -38.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Brazilian northeast coast"
+    },
+    {
+      "id": "sa_east",
+      "name": "Eastern South America",
+      "latitude": -23.0,
+      "longitude": -44.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "city_cluster",
+      "description": "São Paulo/Rio area"
+    },
+    {
+      "id": "sa_uruguay",
+      "name": "Uruguay",
+      "latitude": -34.5,
+      "longitude": -55.5,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Uruguayan coast"
+    },
+    {
+      "id": "sa_south",
+      "name": "Southern Cone",
+      "latitude": -38.0,
+      "longitude": -62.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Argentinian coast"
+    },
+    {
+      "id": "sa_patagonia",
+      "name": "Patagonia",
+      "latitude": -50.0,
+      "longitude": -70.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Southern Chile/Argentina"
+    },
+    {
+      "id": "europe_iceland",
+      "name": "Iceland",
+      "latitude": 65.0,
+      "longitude": -18.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Iceland"
+    },
+    {
+      "id": "europe_norway_north",
+      "name": "Northern Norway",
+      "latitude": 69.5,
+      "longitude": 25.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Norwegian Sea coast"
+    },
+    {
+      "id": "europe_north",
+      "name": "Northern Europe",
+      "latitude": 62.0,
+      "longitude": 15.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Scandinavia"
+    },
+    {
+      "id": "europe_west",
+      "name": "Western Europe",
+      "latitude": 52.0,
+      "longitude": -5.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "UK/Ireland"
+    },
+    {
+      "id": "europe_france",
+      "name": "France",
+      "latitude": 47.0,
+      "longitude": -2.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Bay of Biscay"
+    },
+    {
+      "id": "europe_iberia",
+      "name": "Iberian Peninsula",
+      "latitude": 40.0,
+      "longitude": -8.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Portugal/Spain"
+    },
+    {
+      "id": "europe_central",
+      "name": "Central Europe",
+      "latitude": 49.0,
+      "longitude": 10.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "city_cluster",
+      "description": "Germany"
+    },
+    {
+      "id": "europe_italy",
+      "name": "Italian Peninsula",
+      "latitude": 42.0,
+      "longitude": 14.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Italy"
+    },
+    {
+      "id": "europe_adriatic",
+      "name": "Adriatic Sea",
+      "latitude": 44.0,
+      "longitude": 16.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Croatian coast"
+    },
+    {
+      "id": "europe_greece",
+      "name": "Greece",
+      "latitude": 39.0,
+      "longitude": 24.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Aegean Sea"
+    },
+    {
+      "id": "europe_black_sea",
+      "name": "Black Sea",
+      "latitude": 43.0,
+      "longitude": 35.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Black Sea coast"
+    },
+    {
+      "id": "europe_baltic",
+      "name": "Baltic States",
+      "latitude": 56.0,
+      "longitude": 24.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Latvia/Estonia"
+    },
+    {
+      "id": "europe_east",
+      "name": "Eastern Europe",
+      "latitude": 55.0,
+      "longitude": 37.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "city_cluster",
+      "description": "Western Russia"
+    },
+    {
+      "id": "africa_morocco",
+      "name": "Northwest Africa",
+      "latitude": 32.0,
+      "longitude": -9.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Moroccan coast"
+    },
+    {
+      "id": "africa_med",
+      "name": "Mediterranean Africa",
+      "latitude": 34.0,
+      "longitude": 15.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Libya/Tunisia coast"
+    },
+    {
+      "id": "africa_egypt",
+      "name": "Egypt",
+      "latitude": 31.0,
+      "longitude": 29.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Nile Delta"
+    },
+    {
+      "id": "africa_senegal",
+      "name": "Senegal",
+      "latitude": 14.5,
+      "longitude": -17.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Senegal coast"
+    },
+    {
+      "id": "africa_west",
+      "name": "West Africa",
+      "latitude": 8.0,
+      "longitude": 2.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Gulf of Guinea"
+    },
+    {
+      "id": "africa_congo",
+      "name": "Congo",
+      "latitude": -5.0,
+      "longitude": 12.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Congo river mouth"
+    },
+    {
+      "id": "africa_namibia",
+      "name": "Namibia",
+      "latitude": -22.0,
+      "longitude": 14.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Namibian coast"
+    },
+    {
+      "id": "africa_south",
+      "name": "Southern Africa",
+      "latitude": -33.0,
+      "longitude": 22.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "South Africa"
+    },
+    {
+      "id": "africa_mozambique",
+      "name": "Mozambique",
+      "latitude": -20.0,
+      "longitude": 35.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Mozambique Channel"
+    },
+    {
+      "id": "africa_madagascar",
+      "name": "Madagascar",
+      "latitude": -18.0,
+      "longitude": 47.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Madagascar"
+    },
+    {
+      "id": "africa_east",
+      "name": "East Africa",
+      "latitude": -6.0,
+      "longitude": 39.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Tanzanian coast"
+    },
+    {
+      "id": "africa_horn",
+      "name": "Horn of Africa",
+      "latitude": 8.0,
+      "longitude": 49.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Somalian coast"
+    },
+    {
+      "id": "asia_turkey",
+      "name": "Anatolia",
+      "latitude": 38.0,
+      "longitude": 30.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Turkish coast"
+    },
+    {
+      "id": "asia_yemen",
+      "name": "Yemen",
+      "latitude": 14.0,
+      "longitude": 48.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Gulf of Aden"
+    },
+    {
+      "id": "middle_east",
+      "name": "Middle East",
+      "latitude": 26.0,
+      "longitude": 50.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Arabian Peninsula"
+    },
+    {
+      "id": "asia_pakistan",
+      "name": "Pakistan Coast",
+      "latitude": 25.0,
+      "longitude": 64.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Makran coast"
+    },
+    {
+      "id": "asia_south",
+      "name": "South Asia",
+      "latitude": 20.0,
+      "longitude": 79.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "India"
+    },
+    {
+      "id": "asia_sri_lanka",
+      "name": "Sri Lanka",
+      "latitude": 7.0,
+      "longitude": 81.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Sri Lanka"
+    },
+    {
+      "id": "asia_bengal",
+      "name": "Bay of Bengal",
+      "latitude": 18.0,
+      "longitude": 90.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Bangladesh/Myanmar"
+    },
+    {
+      "id": "asia_thailand",
+      "name": "Thailand",
+      "latitude": 12.0,
+      "longitude": 101.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Gulf of Thailand"
+    },
+    {
+      "id": "asia_vietnam",
+      "name": "Vietnam",
+      "latitude": 16.0,
+      "longitude": 108.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Vietnamese coast"
+    },
+    {
+      "id": "asia_china_south",
+      "name": "South China Sea",
+      "latitude": 22.0,
+      "longitude": 114.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Southern China coast"
+    },
+    {
+      "id": "asia_china_east",
+      "name": "East China Sea",
+      "latitude": 32.0,
+      "longitude": 120.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Eastern China coast"
+    },
+    {
+      "id": "asia_korea",
+      "name": "Korean Peninsula",
+      "latitude": 36.0,
+      "longitude": 128.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "South Korea"
+    },
+    {
+      "id": "asia_japan",
+      "name": "Japan",
+      "latitude": 36.0,
+      "longitude": 138.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Honshu, Japan"
+    },
+    {
+      "id": "asia_hokkaido",
+      "name": "Hokkaido",
+      "latitude": 43.0,
+      "longitude": 143.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Hokkaido, Japan"
+    },
+    {
+      "id": "asia_kamchatka",
+      "name": "Kamchatka",
+      "latitude": 55.0,
+      "longitude": 160.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Kamchatka Peninsula"
+    },
+    {
+      "id": "russia_siberia_east",
+      "name": "Eastern Siberia",
+      "latitude": 65.0,
+      "longitude": 175.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Chukchi Sea"
+    },
+    {
+      "id": "russia_siberia_mid",
+      "name": "Central Siberia",
+      "latitude": 72.0,
+      "longitude": 130.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Laptev Sea"
+    },
+    {
+      "id": "russia_siberia_west",
+      "name": "Western Siberia",
+      "latitude": 72.0,
+      "longitude": 75.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Kara Sea"
+    },
+    {
+      "id": "asia_malay",
+      "name": "Malay Peninsula",
+      "latitude": 4.0,
+      "longitude": 102.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Malaysia"
+    },
+    {
+      "id": "asia_sumatra",
+      "name": "Sumatra",
+      "latitude": 0.0,
+      "longitude": 100.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Sumatra, Indonesia"
+    },
+    {
+      "id": "asia_java",
+      "name": "Java",
+      "latitude": -7.5,
+      "longitude": 110.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Java, Indonesia"
+    },
+    {
+      "id": "asia_borneo",
+      "name": "Borneo",
+      "latitude": 1.0,
+      "longitude": 114.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Borneo"
+    },
+    {
+      "id": "asia_philippines",
+      "name": "Philippines",
+      "latitude": 14.0,
+      "longitude": 121.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Luzon, Philippines"
+    },
+    {
+      "id": "asia_new_guinea",
+      "name": "New Guinea",
+      "latitude": -5.0,
+      "longitude": 142.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "New Guinea"
+    },
+    {
+      "id": "oceania_australia_west",
+      "name": "Western Australia",
+      "latitude": -28.0,
+      "longitude": 115.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Perth region"
+    },
+    {
+      "id": "oceania_australia_north",
+      "name": "Northern Australia",
+      "latitude": -15.0,
+      "longitude": 132.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Darwin region"
+    },
+    {
+      "id": "oceania_australia_east",
+      "name": "Eastern Australia",
+      "latitude": -33.0,
+      "longitude": 151.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "city_cluster",
+      "description": "Sydney/Melbourne"
+    },
+    {
+      "id": "oceania_australia_south",
+      "name": "Southern Australia",
+      "latitude": -35.0,
+      "longitude": 138.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "region",
+      "description": "Adelaide region"
+    },
+    {
+      "id": "oceania_tasmania",
+      "name": "Tasmania",
+      "latitude": -42.0,
+      "longitude": 147.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "Tasmania"
+    },
+    {
+      "id": "oceania_new_zealand",
+      "name": "New Zealand",
+      "latitude": -41.0,
+      "longitude": 174.0,
+      "size": 4,
+      "color": "#6366f1",
+      "category": "island",
+      "description": "New Zealand"
+    }
+  ]
